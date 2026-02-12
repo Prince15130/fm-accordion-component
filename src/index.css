@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@400;600;700&display=swap");
+
+:root {
+  /* Colors */
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-purple-950: #301534;
+  --color-purple-600: #301534;
+  --color-purple-100: #f8eeff;
+  --color-violet-600: #ad28eb;
+
+  /* Spacing */
+  --spacing-100: 0.5rem;
+  --spacing-125: 0.625rem;
+  --spacing-150: 0.75rem;
+  --spacing-175: 0.875rem;
+  --spacing-200: 1rem;
+  --spacing-225: 1.25rem;
+  --spacing-300: 1.5rem;
+  --spacing-350: 1.75rem;
+  --spacing-400: 2rem;
+  --spacing-500: 2.5rem;
+
+  /*Fonts*/
+  --font-regular: "Work Sans Regular", sans-serif;
+  --font-medium: "Work Sans SemiBold", sans-serif;
+  --font-bold: "Work Sans Bold", sans-serif;
+  --fontSize-regular: 1rem;
+  --fontSize-bold: 3.5rem;
+  --fontSize-medium: 1.125rem;
+  --lineHeight-regular: 1.5rem;
+  --lineHeight-bold: 4.125rem;
+  --lineHeight-medium: 1.3125rem;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-purple-100);
+  font-family:
+    "Work Sans",
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    "Roboto",
+    "Oxygen",
+    "Ubuntu",
+    "Cantarell",
+    sans-serif;
+}
